@@ -76,7 +76,6 @@ export default function Navbar() {
     { name: "Payment Details", id: "registration", isPage: true},
     { name: "Call For Papers", id: "call-for-papers", isPage: true },
     { name: "Guidelines & Policies", id: "guidelines", isPage: true },
-    { name: "Committee", id: "committee", isPage: true },
     { name: "Venue", id: "venue", isPage: false },
   ];
 
