@@ -71,11 +71,13 @@ export default function Navbar() {
     { name: "Home", id: "home", isPage: false },
     { name: "About", id: "about", isPage: false },
     { name: "Tracks", id: "tracks", isPage: false },
-    { name: "Speakers", id: "speakers", isPage: false },
+    
     { name: "Schedule", id: "dates", isPage: false },
     { name: "Payment Details", id: "registration", isPage: true},
     { name: "Call For Papers", id: "call-for-papers", isPage: true },
     { name: "Guidelines & Policies", id: "guidelines", isPage: true },
+    { name: "WIE Track", id: "wie-track", isPage: true },
+    { name: "LMAG Track", id: "lmag-track", isPage: true },
     { name: "Venue", id: "venue", isPage: false },
   ];
 

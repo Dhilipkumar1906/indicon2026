@@ -8,7 +8,9 @@ import TopBar from "./components/TopBar.jsx";
 import About from "./components/AboutSection.jsx"; // Capitalized 'About' for React standards
 import Guidelines from "./Pages/Guidelines.jsx";
 import Registration from "./Pages/Registrations.jsx";
+import WIETrack from "./Pages/WIETrack";
 import CallForPapers from "./Pages/CallForPaper.jsx"; 
+import LMAGTrack from "./Pages/LMAGTrack";
 
 
 function App() {
@@ -48,6 +50,8 @@ function App() {
           <Route path="/guidelines" element={<Guidelines />} />
           <Route path="/registration" element={<Registration />} />
           <Route path="/about" element={<About />} /> {/* Capitalized <About /> */}
+          <Route path="/wie-track" element={<WIETrack />} />
+          <Route path="/lmag-track" element={<LMAGTrack />} />
           <Route path="/call-for-papers" element={<CallForPapers />} />
           
         </Routes>
