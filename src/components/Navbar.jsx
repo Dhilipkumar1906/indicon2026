@@ -76,6 +76,7 @@ export default function Navbar() {
     { name: "Payment Details", id: "registration", isPage: true},
     { name: "Call For Papers", id: "call-for-papers", isPage: true },
     { name: "Guidelines & Policies", id: "guidelines", isPage: true },
+    { name: "IC Awards", id: "ic-awards", isPage: true },
     { name: "WIE Track", id: "wie-track", isPage: true },
     { name: "LMAG Track", id: "lmag-track", isPage: true },
     { name: "Venue", id: "venue", isPage: false },

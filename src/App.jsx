@@ -11,7 +11,7 @@ import Registration from "./Pages/Registrations.jsx";
 import WIETrack from "./Pages/WIETrack";
 import CallForPapers from "./Pages/CallForPaper.jsx"; 
 import LMAGTrack from "./Pages/LMAGTrack";
-
+import ICAwards from "./Pages/ICAwards.jsx";
 
 function App() {
   
@@ -50,9 +50,11 @@ function App() {
           <Route path="/guidelines" element={<Guidelines />} />
           <Route path="/registration" element={<Registration />} />
           <Route path="/about" element={<About />} /> {/* Capitalized <About /> */}
+          <Route path="/ic-awards" element={<ICAwards />} />
           <Route path="/wie-track" element={<WIETrack />} />
           <Route path="/lmag-track" element={<LMAGTrack />} />
           <Route path="/call-for-papers" element={<CallForPapers />} />
+
           
         </Routes>
       </BrowserRouter>
