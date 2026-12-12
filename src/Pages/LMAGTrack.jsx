@@ -5,13 +5,9 @@ import {
   ArrowDown,
   ArrowUpRight,
   CalendarDays,
-  Clock3,
-  MapPin,
   Coffee,
   Mic2,
-  Users,
   Sparkles,
-  ArrowRight,
 } from "lucide-react";
 
 import Navbar from "../components/Navbar";
@@ -19,75 +15,75 @@ import Navbar from "../components/Navbar";
 // ========================================
 // LMAG PROGRAMME DATA
 // ========================================
-
 const sessions = [
   {
-    time: "09:30 – 10:00 AM",
+    
     title: "LM Benefits",
-    speaker: "Rajendra Asthana",
+    speaker: "Rajendra K. Asthana",
+    photo: "01-rajendra-asthana.jpg",
     location: "Delhi",
     category: "LIFE MEMBER INSIGHTS",
   },
   {
-    time: "10:00 – 10:20 AM",
     title: "HAPPY HABITS",
     speaker: "Kannan Rajagopalan",
+    photo: "02-kannan-rajagopalan.jpg",
     location: "Hyderabad",
     category: "PERSONAL WELL-BEING",
   },
   {
-    time: "10:20 – 10:40 AM",
     title: "AI Assisted Systems in C & C",
-    speaker: "Srinivasan Vatsal*",
+    speaker: "Dr Srinivasan Vathsal",
+    photo: "03-srinivasan-vatsal.jpg",
     location: "Chennai",
     category: "TECHNOLOGY",
   },
   {
-    time: "10:40 – 11:00 AM",
     title: "How to be happy",
-    speaker: "Sudhanshu Jamuar",
+    speaker: "Sudhanshu Shekhar Jamuar",
+    photo: "04-sudhanshu-jamuar.jpg",
     location: "Delhi",
     category: "WELL-BEING",
   },
   {
-    time: "11:15 – 11:35 AM",
     title: "Region Alignment",
     speaker: "Deepak Mathur",
+    photo: "05-deepak-mathur.jpg",
     location: "Gujarat",
     category: "LEADERSHIP",
   },
   {
-    time: "11:35 – 11:55 AM",
-    title: "The Art of Networking",
-    speaker: "Sunderesh Subramaniam",
+    title: "Technology of Networking in Operation Sindoor",
+    speaker: "Dr. Sundaresh Subramaniam",
+    photo: "06-sunderesh-subramaniam.jpg",
     location: "Chennai",
     category: "PROFESSIONAL NETWORKING",
   },
   {
-    time: "11:55 – 12:15 PM",
     title: "Networking for Success",
     speaker: "T S Rangarajan",
+    photo: "07-ts-rangarajan.jpg",
     location: "Chennai",
     category: "NETWORKING",
   },
   {
-    time: "12:15 – 12:35 PM",
-    title: "DC Microgrid",
-    speaker: "R Ramanathan*",
+    title: "Hybrid Micro Grids",
+    speaker: "R  Ramarathnam",
+    photo: "08-r-ramanathan.jpg",
     location: "Chennai",
     category: "ENERGY & TECHNOLOGY",
   },
   {
-    time: "12:35 – 12:55 PM",
     title: "My journey to Life member",
     speaker: "M J Khurjekar",
+    photo: "09-mj-khurjekar.jpg",
     location: "Pune",
     category: "LIFE MEMBER JOURNEY",
   },
   {
-    time: "12:55 – 01:15 PM",
     title: "Sleep - The forgotten Pillar of Good Health",
     speaker: "Koruthu Verughese",
+    photo: "10-koruthu-verughese.jpg",
     location: "Kerala",
     category: "HEALTH & WELLNESS",
   },
@@ -126,63 +122,72 @@ const stagger = {
 // ========================================
 
 const SessionRow = ({ session, index }) => {
+  const imageOnLeft = index % 2 === 0;
+
   return (
-    <motion.div
+    <motion.article
       variants={fadeUp}
-      className="group grid grid-cols-[42px_minmax(0,1fr)] md:grid-cols-[90px_minmax(0,1fr)_190px] gap-x-3 gap-y-4 sm:gap-x-5 md:gap-8 py-6 sm:py-8 border-b border-[#DED4BF] items-start"
+      className="group grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 items-center py-8 sm:py-10 md:py-12 border-b border-[#DED4BF]"
     >
-      {/* Number */}
-      <div>
-        <span className="font-serif text-3xl sm:text-4xl text-[#B58B32] group-hover:text-[#4A0012] transition-colors">
-          {String(index + 1).padStart(2, "0")}
-        </span>
+      {/* Uniform portrait frame – alternates sides on desktop */}
+      <div
+        className={`${imageOnLeft ? "md:order-1" : "md:order-2"} w-full flex justify-center ${imageOnLeft ? "md:justify-start" : "md:justify-end"}`}
+      >
+        <div className="relative w-full max-w-[260px] sm:max-w-[280px] md:max-w-[300px]">
+          <div className="relative w-full aspect-[4/5] overflow-hidden rounded-2xl bg-[#E9E0D0] border border-[#D8CBAF] shadow-[0_16px_40px_rgba(74,0,18,0.12)]">
+            <img
+              src={`/images/lmag-speakers/${session.photo}`}
+              alt={`Portrait of ${session.speaker}`}
+              loading="lazy"
+              className="absolute inset-0 w-full h-full object-cover object-[center_20%] transition-transform duration-700 group-hover:scale-[1.03]"
+              onError={(event) => {
+                event.currentTarget.style.visibility = "hidden";
+              }}
+            />
+            <div className="absolute inset-0 border-[6px] sm:border-[8px] border-white/10 pointer-events-none rounded-2xl" />
+            <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 bg-[#4A0012]/90 text-[#F4D03F] text-[9px] sm:text-[10px] tracking-[0.18em] font-bold px-3 py-2 rounded-full">
+              LMAG SPEAKER
+            </div>
+          </div>
+          <div
+            className={`hidden md:block absolute -z-10 top-4 ${imageOnLeft ? "-left-4" : "-right-4"} w-full h-full border border-[#B58B32]/45 rounded-2xl`}
+          />
+        </div>
       </div>
 
-      {/* Main content */}
-      <div>
-        <p className="text-[10px] font-bold tracking-[0.22em] text-[#A77A20] mb-3">
-          {session.category}
-        </p>
+      {/* Session information */}
+      <div
+        className={`${imageOnLeft ? "md:order-2 md:pl-2" : "md:order-1 md:pr-2"} min-w-0 w-full`}
+      >
+        <div className="flex items-center gap-3 mb-4 sm:mb-5">
+          <span className="font-serif text-3xl sm:text-4xl text-[#B58B32] group-hover:text-[#4A0012] transition-colors">
+            {String(index + 1).padStart(2, "0")}
+          </span>
+          <span className="h-px flex-1 max-w-16 bg-[#D8CBAF]" />
+          <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.15em] text-[#A77A20]">
+            {session.category}
+          </span>
+        </div>
 
-        <h3 className="font-serif text-xl sm:text-2xl md:text-3xl text-[#4A0012] leading-snug break-words group-hover:translate-x-1 transition-transform duration-300">
+        <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#4A0012] leading-tight break-words">
           {session.title}
         </h3>
 
-        <div className="flex items-start sm:items-center gap-2 mt-3 sm:mt-4 text-[#76666A] text-sm min-w-0">
-          <Mic2 size={15} className="text-[#A77A20]" />
-          <span className="text-base sm:text-lg font-bold text-[#4A0012] leading-snug break-words">
-            {session.speaker}
-          </span>
-        </div>
-      </div>
-
-      {/* Time and location */}
-      <div className="col-start-2 md:col-start-auto flex flex-col sm:flex-row md:flex-col gap-3 sm:gap-6 md:gap-4 md:border-l border-[#DED4BF] md:pl-6 min-w-0">
-
-        <div>
-          <p className="text-[9px] tracking-[0.2em] text-[#A77A20] font-bold mb-2">
-            TIME
-          </p>
-
-          <div className="flex items-start sm:items-center gap-2 text-[#4A0012] text-xs sm:text-sm font-semibold leading-snug">
-            <Clock3 size={14} />
-            {session.time}
+        <div className="flex items-start gap-3 mt-5 sm:mt-6">
+          <div className="w-9 h-9 rounded-full bg-[#F4D03F]/25 flex items-center justify-center shrink-0">
+            <Mic2 size={16} className="text-[#A77A20]" />
+          </div>
+          <div className="min-w-0">
+            <p className="text-[9px] tracking-[0.2em] text-[#A77A20] font-bold mb-1">SPEAKER</p>
+            <p className="text-lg sm:text-xl font-bold text-[#4A0012] leading-snug break-words">
+              {session.speaker}
+            </p>
           </div>
         </div>
 
-        <div>
-          <p className="text-[9px] tracking-[0.2em] text-[#A77A20] font-bold mb-2">
-            LOCATION
-          </p>
-
-          <div className="flex items-start sm:items-center gap-2 text-[#76666A] text-xs sm:text-sm">
-            <MapPin size={14} className="text-[#A77A20]" />
-            {session.location}
-          </div>
-        </div>
 
       </div>
-    </motion.div>
+    </motion.article>
   );
 };
 
@@ -273,7 +278,7 @@ export default function LMAGTrack() {
             </a>
 
             <span className="text-white/60 text-xs tracking-wider">
-              18 DECEMBER 2026
+              18 & 19 DECEMBER 2026
             </span>
 
           </div>
@@ -322,9 +327,9 @@ export default function LMAGTrack() {
               </div>
 
               <div>
-                <p className="text-[#F4D03F] text-2xl font-serif">01</p>
+                <p className="text-[#F4D03F] text-2xl font-serif">02</p>
                 <p className="text-white/50 text-[9px] tracking-widest mt-1">
-                  DAY
+                  DAYS
                 </p>
               </div>
 
@@ -338,45 +343,13 @@ export default function LMAGTrack() {
 
     </div>
 
-    {/* Bottom information strip */}
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 border-b border-[#D8CBAF] py-5 sm:py-6 mt-4 sm:mt-5">
-
-      <div className="flex items-center gap-3">
-        <CalendarDays className="text-[#A77A20]" size={19} />
-        <div>
-          <p className="text-[9px] text-[#A77A20] tracking-widest font-bold">
-            DATE
-          </p>
-          <p className="text-xs text-[#4A0012] font-semibold mt-1">
-            18 December 2026
-          </p>
-        </div>
+    {/* Event dates */}
+    <div className="flex items-center justify-center gap-3 border-b border-[#D8CBAF] py-5 sm:py-6 mt-4 sm:mt-5">
+      <CalendarDays className="text-[#A77A20]" size={19} />
+      <div>
+        <p className="text-[9px] text-[#A77A20] tracking-widest font-bold">DATES</p>
+        <p className="text-xs text-[#4A0012] font-semibold mt-1">18 &amp; 19 December 2026</p>
       </div>
-
-      <div className="flex items-center gap-3">
-        <Clock3 className="text-[#A77A20]" size={19} />
-        <div>
-          <p className="text-[9px] text-[#A77A20] tracking-widest font-bold">
-            PROGRAMME
-          </p>
-          <p className="text-xs text-[#4A0012] font-semibold mt-1">
-            Special Track Sessions
-          </p>
-        </div>
-      </div>
-
-      <div className="flex items-center gap-3">
-        <MapPin className="text-[#A77A20]" size={19} />
-        <div>
-          <p className="text-[9px] text-[#A77A20] tracking-widest font-bold">
-            VENUE
-          </p>
-          <p className="text-xs text-[#4A0012] font-semibold mt-1">
-            Sri Sairam Engineering College
-          </p>
-        </div>
-      </div>
-
     </div>
 
   </div>
@@ -441,10 +414,10 @@ export default function LMAGTrack() {
 
               <div>
                 <h3 className="font-serif text-4xl md:text-5xl text-[#4A0012]">
-                  01
+                  02
                 </h3>
                 <p className="text-[9px] md:text-xs text-[#76666A] tracking-widest mt-2">
-                  DAY
+                  DAYS
                 </p>
               </div>
 
@@ -512,12 +485,10 @@ export default function LMAGTrack() {
               </p>
 
               <h3 className="font-serif text-4xl text-[#4A0012] mt-2">
-                18.12.2026
+                18–19.12.2026
               </h3>
 
-              <p className="text-xs text-[#76666A] mt-2">
-                Sri Sairam Engineering College
-              </p>
+
 
             </div>
 
@@ -599,9 +570,7 @@ export default function LMAGTrack() {
               TEA BREAK
             </p>
 
-            <p className="font-serif text-2xl sm:text-3xl text-[#4A0012] mt-2">
-              11:00 – 11:15 AM
-            </p>
+
 
           </div>
 
@@ -713,14 +682,9 @@ export default function LMAGTrack() {
 
               <div className="pt-6 border-t border-white/20">
 
-                <div className="flex items-center gap-3 text-[#F4D03F] text-sm">
-                  <MapPin size={18} />
-                  Sri Sairam Engineering College, Chennai
-                </div>
-
-                <div className="flex items-center gap-3 text-white/60 text-sm mt-4">
+                <div className="flex items-center gap-3 text-white/60 text-sm">
                   <CalendarDays size={18} />
-                  18 December 2026
+                  18 & 19 December 2026
                 </div>
 
               </div>

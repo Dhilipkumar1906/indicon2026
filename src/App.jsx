@@ -12,6 +12,7 @@ import WIETrack from "./Pages/WIETrack";
 import CallForPapers from "./Pages/CallForPaper.jsx"; 
 import LMAGTrack from "./Pages/LMAGTrack";
 import ICAwards from "./Pages/ICAwards.jsx";
+import Committee from "./Pages/Committee.jsx"
 
 function App() {
   
@@ -54,6 +55,8 @@ function App() {
           <Route path="/wie-track" element={<WIETrack />} />
           <Route path="/lmag-track" element={<LMAGTrack />} />
           <Route path="/call-for-papers" element={<CallForPapers />} />
+          <Route path="/Committee" element={<Committee />} />
+
 
           
         </Routes>
