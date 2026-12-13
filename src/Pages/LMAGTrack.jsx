@@ -169,21 +169,21 @@ const SessionRow = ({ session, index }) => {
           </span>
         </div>
 
-        <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#4A0012] leading-tight break-words">
-          {session.title}
-        </h3>
-
         <div className="flex items-start gap-3 mt-5 sm:mt-6">
           <div className="w-9 h-9 rounded-full bg-[#F4D03F]/25 flex items-center justify-center shrink-0">
             <Mic2 size={16} className="text-[#A77A20]" />
           </div>
           <div className="min-w-0">
             <p className="text-[9px] tracking-[0.2em] text-[#A77A20] font-bold mb-1">SPEAKER</p>
-            <p className="text-lg sm:text-xl font-bold text-[#4A0012] leading-snug break-words">
+            <p className="text-2xl sm:text-3xl lg:text-3xl font-bold text-[#4A0012] leading-snug break-words">
               {session.speaker}
             </p>
           </div>
         </div>
+
+        <h3 className="font-serif text-lg sm:text-xl lg:text-2xl text-[#4A0012] leading-snug break-words mt-3">
+          {session.title}
+        </h3>
 
 
       </div>

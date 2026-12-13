@@ -40,3 +40,54 @@ html, body {
   overflow-x: hidden;
   max-width: 100%;
 }
+
+/* Premium slow light sweep */
+
+.shine-gold,
+.shine-white {
+  position: relative;
+  display: inline-block;
+  overflow: visible;
+}
+
+.shine-gold::after,
+.shine-white::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  pointer-events: none;
+
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    transparent 43%,
+    rgba(255, 255, 255, 0.15) 46%,
+    rgba(255, 255, 255, 0.65) 48%,
+    #ffffff 50%,
+    rgba(255, 255, 255, 0.85) 52%,
+    rgba(255, 255, 255, 0.25) 55%,
+    transparent 60%,
+    transparent 100%
+  );
+
+  background-size: 300% 100%;
+  background-position: 120% 0;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  filter: drop-shadow(0 0 7px rgba(255, 238, 160, 0.8));
+
+  animation: lightTravel 2.8s ease-in-out 1.2s 1 forwards;
+}
+
+@keyframes lightTravel {
+  from {
+    background-position: 120% 0;
+  }
+
+  to {
+    background-position: -120% 0;
+  }
+}

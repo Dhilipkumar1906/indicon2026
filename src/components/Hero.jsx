@@ -1,3 +1,4 @@
+
 import earth from "../assets/image/earth.jpg";
 import { useNavigate } from "react-router-dom";
 import LogoStrip from "./LogoStrip";
@@ -19,7 +20,7 @@ export default function Hero() {
         `,
       }}
     >
-      <div className="max-w-5xl mx-auto text-center px-6 pt-30 ">
+      <div className="max-w-5xl mx-auto text-center px-6 pt-30">
         <LogoStrip />
 
         <div className="mb-7 fade-up mt-3">
@@ -31,11 +32,17 @@ export default function Hero() {
             In Association with IEEE Madras Section presents 23rd Edition of
           </p>
         </div>
-        
-        <h1 className="mt-2 text-5xl md:text-7xl font-bold text-white font-['Playfair_Display'] fade-up">
-          <p>IEEE</p>
-          <span className="text-[#F4D03F] drop-shadow-lg">INDICON 2026</span>
-        </h1>
+
+       <h1 className="mt-2 text-5xl md:text-7xl font-bold font-['Playfair_Display'] fade-up">
+  <p className="text-white shine-white">IEEE</p> <br />
+
+  <span
+    className="text-[#F4D03F] drop-shadow-lg shine-gold"
+    data-text="INDICON 2026"
+  >
+    INDICON 2026
+  </span>
+</h1>
 
         <p className="mt-8 text-lg md:text-2xl text-white/90 leading-relaxed font-['Cinzel']">
           Net-Zero Cyber-Physical Intelligence: AI, 6G & Sustainable Electronics
@@ -50,7 +57,7 @@ export default function Hero() {
           <button
             onClick={() => {
               window.scrollTo(0, 0);
-              navigate("/registration"); // Navigates to the Registration page
+              navigate("/registration");
             }}
             className="bg-[#F4D03F] text-[#4A0012] px-8 py-4 rounded-full font-semibold hover:scale-105 transition"
           >
@@ -60,7 +67,7 @@ export default function Hero() {
           <button
             onClick={() => {
               window.scrollTo(0, 0);
-              navigate("/guidelines"); // Navigates to Guidelines page
+              navigate("/guidelines");
             }}
             className="border border-[#F4D03F] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#F4D03F] hover:text-[#4A0012] transition"
           >
