@@ -33,16 +33,19 @@ export default function Hero() {
           </p>
         </div>
 
-       <h1 className="mt-2 text-5xl md:text-7xl font-bold font-['Playfair_Display'] fade-up">
-  <p className="text-white shine-white">IEEE</p> <br />
+        <h1 className="mt-2 text-5xl md:text-7xl font-bold font-['Playfair_Display'] fade-up">
+          <p className="text-white shine-white" data-text="IEEE">
+            IEEE
+          </p>
+          <br />
 
-  <span
-    className="text-[#F4D03F] drop-shadow-lg shine-gold"
-    data-text="INDICON 2026"
-  >
-    INDICON 2026
-  </span>
-</h1>
+          <span
+            className="text-[#F4D03F] drop-shadow-lg shine-gold"
+            data-text="INDICON 2026"
+          >
+            INDICON 2026
+          </span>
+        </h1>
 
         <p className="mt-8 text-lg md:text-2xl text-white/90 leading-relaxed font-['Cinzel']">
           Net-Zero Cyber-Physical Intelligence: AI, 6G & Sustainable Electronics
@@ -53,7 +56,9 @@ export default function Hero() {
           📅 18 - 20 December 2026 | Sri Sairam Engineering College, Chennai, India
         </div>
 
+        {/* Action Buttons */}
         <div className="mt-10 flex flex-wrap justify-center gap-4">
+
           <button
             onClick={() => {
               window.scrollTo(0, 0);
@@ -64,15 +69,20 @@ export default function Hero() {
             Register Now
           </button>
 
-          <button
-            onClick={() => {
-              window.scrollTo(0, 0);
-              navigate("/guidelines");
-            }}
-            className="border border-[#F4D03F] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#F4D03F] hover:text-[#4A0012] transition"
-          >
-            Submit Paper
-          </button>
+          {/* Brochure Download */}
+          <a
+    href="/callforpapers.pdf"
+    download="IEEE_INDICON_2026_Call_For_Papers.pdf"
+    className="border border-[#F4D03F] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#F4D03F] hover:text-[#4A0012] hover:scale-105 transition"
+  >
+    Download Brochure
+  </a>
+
+
+
+          {/* Call for Papers */}
+          
+
         </div>
 
         <div className="mt-3 flex justify-center animate-fadeInUp"></div>
