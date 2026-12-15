@@ -144,33 +144,11 @@ export default function Registration() {
             </motion.div>
 
             {/* Deadline Banner */}
-            <motion.div variants={itemVariants} className="max-w-2xl mx-auto bg-red-50 border border-red-100 rounded-2xl p-4 mb-10 text-center flex flex-col sm:flex-row items-center justify-center gap-3 shadow-sm">
-              <span className="text-xl">⏳</span>
-              <p className="text-red-800 font-medium text-sm md:text-base">
-                <strong className="font-bold">Important:</strong> Registration window closes on <span className="underline decoration-red-300 decoration-2 underline-offset-2">10 November 2026</span>.
-              </p>
-            </motion.div>
+            
 
             {/* Final CTA Button */}
             <motion.div variants={itemVariants} className="text-center pb-10">
-              <button
-                onClick={() => setShowPopup(true)}
-                className="
-                  relative group overflow-hidden
-                  bg-[#F4D03F] text-[#4A0012]
-                  px-10 py-4 rounded-full font-bold text-base md:text-lg
-                  shadow-[0_8px_30px_rgba(244,208,63,0.3)]
-                  hover:shadow-[0_10px_40px_rgba(244,208,63,0.5)]
-                  transition-all duration-300 transform hover:scale-105
-                "
-              >
-                <span className="relative z-10 flex items-center gap-2">
-                  Proceed to Registration
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </span>
-              </button>
+              
             </motion.div>
 
           </motion.div>
