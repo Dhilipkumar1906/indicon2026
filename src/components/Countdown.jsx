@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 export default function Countdown() {
-  const targetDate = new Date("2026-12-26T09:00:00").getTime();
+  const targetDate = new Date("2026-12-18T09:00:00").getTime();
 
   const [timeLeft, setTimeLeft] = useState({});
 
