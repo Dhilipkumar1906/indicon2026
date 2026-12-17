@@ -13,7 +13,7 @@ const sections = [
       { name: "Dr. Debabrata Das", role: "Past Chair, IEEE India Council", image: "/committee/4.jpg" },
       { name: "Shri. Deepak Mathur", role: "Member, IEEE Governance (2026)", image: "/committee/5.jpg" },
       { name: "Dr. S. M. Sameer", role: "R10 Director-Elect (2025–2026)", image: "/committee/6.jpg" },
-      { name: "Shri. Srikanth Chandrasekaran", role: "Country Head, GIEEE, Bangalore", image: "/committee/7.jpg" },
+      
       { name: "Manfred (Fred) Schindler", role: "Past IEEE VP, Technical Activities", image: "/committee/9.webp" },
     ],
   },
