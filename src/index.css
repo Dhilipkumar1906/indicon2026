@@ -91,3 +91,34 @@ html, body {
     background-position: -120% 0;
   }
 }
+
+@keyframes motionPopup {
+  0% {
+    opacity: 0;
+    transform: translateX(120px) translateY(25px) scale(0.82) rotateY(-12deg);
+    filter: blur(8px);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translateX(-10px) translateY(0) scale(1.02) rotateY(2deg);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) translateY(0) scale(1) rotateY(0);
+    filter: blur(0);
+  }
+}
+
+.motion-popup {
+  animation: motionPopup 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-popup {
+    animation: none;
+  }
+}

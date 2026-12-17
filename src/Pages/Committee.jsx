@@ -27,6 +27,14 @@ const sections = [
     ],
   },
   {
+    id: "technical-program-chair",
+    sectionName: "Technical Program Chair",
+    members: [
+      { name: "Dr. K. Palanikumar", role: "Principal, Sri Sairam Institute of Technology", image: "/committee/india-council/palanikumar.jpg" },
+      { name: "Dr. S. Radha", role: "Secretary, IEEE Madras Section · Principal, SSN College of Engineering", image: "/committee/india-council/Dr. S. Radha.png" },
+    ],
+  },
+  {
     id: "conference-chair",
     sectionName: "Conference Chair",
     members: [
@@ -38,10 +46,8 @@ const sections = [
     sectionName: "IEEE India Council",
     subtitle: "Leadership and committee members",
     members: [
-      { name: "Dr. Preeti Bajaj", role: "Chair-Elect, IEEE India Council (2025–2026)", image: "/committee/india-council/Dr. Preeti Bajaj.png" },
       { name: "Dr. Nandhan", role: "Secretary, IEEE India Council", image: "/committee/india-council/Dr. Nandhan.png" },
       { name: "Dr. Rajashree Jain", role: "Treasurer, IEEE India Council", image: "/committee/india-council/Dr. Rajashree Jain.png" },
-      { name: "Mr. Deepak Mathur", role: "Ombudsman", image: "/committee/5.jpg" },
       { name: "Mr. Sanjay Kar Chowdhury", role: "Vice Chair – Awards", image: "/committee/india-council/Mr. Sanjay Kar Chowdhury.png" },
       { name: "Dr. Chanakya Kumar Jha", role: "Vice Chair – Educational Activities", image: "/committee/india-council/chanakyakumar.jpg" },
       { name: "Mr. Sumit P. Makwana", role: "Vice Chair – Electronic Information, Communication and Management (ECIM)", image: "/committee/india-council/Mr. Sumit P Makwana.png" },
@@ -63,6 +69,7 @@ const sections = [
       { name: "Dr. Geetam Singh Tomar", role: "Section Chair, Madhya Pradesh", image: "/committee/india-council/geethamtomar.webp" },
       { name: "Dr. Yogesh Chauhan", role: "Section Chair, Uttar Pradesh", image: "/committee/india-council/Dr. Yogesh Chauhan.png" },
       { name: "Sri Chandrasekaran", role: "GIEEE India Office, GIEEE Bangalore", image: "/committee/india-council/Sri Chandrasekaran.png" },
+      { name: "Dr. Amit kumar", role: "2027 Chair-Elect, IEEE India Council", image: "/committee/37.jpg" },
     ],
   },
   {
@@ -98,6 +105,7 @@ const sections = [
       { name: "Dr. V. Brindha Devi", role: "Professor, IT Department, Sri Sairam Institute of Technology", image: "/committee/india-council/brindhadevi.jpg" },
       { name: "G. Saritha", role: "Associate Professor, ECE · IEEE Student Branch Counsellor, Sri Sairam Institute of Technology", image: "/committee/india-council/saritha.png" },
       { name: "Dr. K. Mohan Raj", role: "Associate Professor, Sri Sairam Engineering College", image: "/committee/india-council/mohanraj.jpg" },
+      { name: "Dr. S. Sankari", role: "Professor, IT Dept · Sri Sairam Engineering College", image: "/committee/india-council/sankari.png" },
       { name: "Sivasakthi T", role: "Associate Professor, Sri Sairam Engineering College", image: "/committee/india-council/sivasakthi.jpg" },
       { name: "Dr. Somaprathiba", role: "Chair, WIE Madras Section · WIE Track Chair", image: "/committee/india-council/somaprathiba.jpg" },
       { name: "Dr. R. Praveen", role: "Assistant Professor, CSE-NITPY · Publication Chair", image: "/committee/20.jpg" },
@@ -255,14 +263,6 @@ export default function Committee() {
               >
                 {/* Section Header */}
                 <div className="mb-10 flex flex-col items-center text-center sm:mb-12">
-                  <div className="mb-2 flex items-center gap-3">
-                    <span className="h-[1px] w-7 bg-[#D4AF37]/70 sm:w-8" />
-                    <span className="text-[10px] font-bold uppercase tracking-[0.26em] text-[#A77A20] sm:text-[11px]">
-                      {section.members.length}{" "}
-                      {section.members.length === 1 ? "Member" : "Members"}
-                    </span>
-                    <span className="h-[1px] w-7 bg-[#D4AF37]/70 sm:w-8" />
-                  </div>
                   <h2 className="font-serif text-2xl font-bold tracking-tight text-[#4A0012] sm:text-3xl md:text-4xl">
                     {section.sectionName}
                   </h2>
